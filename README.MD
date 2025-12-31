@@ -50,6 +50,8 @@ Aktifkan virtual environment, kemudian install dependensi berikut:
 ```bash
 pip install "numpy<2.0" mediapipe==0.10.14 tensorflow==2.16.1 opencv-python==4.9.0.80 protobuf==4.25.3
 
+Dependensi sistem dikelola menggunakan file requirements.txt untuk memastikan konsistensi lingkungan pengembangan serta memudahkan replikasi sistem.
+
 2. Menjalankan Aplikasi
 
 Jalankan file utama:
